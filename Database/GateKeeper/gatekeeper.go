@@ -14,6 +14,7 @@ import (
 
 var dbClient pb.DBNodeClient
 
+
 func main() {
     // Connect to DB Node
     conn, err := grpc.Dial("localhost:50051", grpc.WithInsecure())
